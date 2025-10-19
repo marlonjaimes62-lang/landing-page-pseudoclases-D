@@ -1,0 +1,188 @@
+:root {
+  --primer-color: rgb(7, 218, 147);
+  --text-color: rgb(15, 12, 12);
+  --bg-color: white;
+  --white: white;
+  --max-width: 1200px;
+  --padding: 20px;
+  --background-image: url('dentista.jpeg');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.header {
+  background: var(--white);
+  padding: var(--padding);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.icono {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.barra {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.barra a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.barra a:hover {
+  color: var(--primer-color);
+}
+
+.contact a {
+  color: var(--primer-color);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.main {
+  display: flex;
+  min-height: 90vh;
+}
+
+.informacion {
+  flex: 1;
+  background: var(--background-image) no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  padding: var(--padding);
+  position: relative;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.contenido {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.contenido::before {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 80%;
+  background: var(--primer-color);
+  top: 10%;
+  left: -10px;
+}
+
+.contenido h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.contenido .highlight {
+  color: var(--primer-color);
+}
+
+.contenido p {
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.boton {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.boton.primario {
+  background: var(--primer-color);
+  color: var(--white);
+}
+
+.boton.secundario:hover {
+  background: #16a085;
+}
+
+.boton.secundario {
+  background: var(--white);
+  color: var(--primer-color);
+  border: 2px solid var(--primer-color);
+}
+
+.boton.secundario:hover {
+  background: var(--primer-color);
+  color: var(--white);
+}
+
+.listado {
+  flex: 1;
+  background: var(--white);
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.listadoa {
+  width: 100%;
+  max-width: 400px;
+}
+
+.listadoa h2 {
+  margin-bottom: 20px;
+  color: var(--primer-color);
+}
+
+.tlistado {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tlistado input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.tlistado input:focus {
+  outline: none;
+  border-color: green;
+  box-shadow: 0 0 5px var(--primer-color);
+}
+
+.tlistado input:invalid {
+  border-color: red;
+}
+
+button[type="submit"] {
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+
+
+
